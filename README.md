@@ -38,5 +38,5 @@
 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,webstorm" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,webstorm,linux"/>
 </p>
