@@ -1,20 +1,24 @@
-Hi 👋, I'm Armin Sarafrazi 'TheARVEX'
+<h1 align=center> Hi 👋 , I'm ArminSarafrazi 'TheARVEX'</h1>  
 
-💻 Aspiring React & Full Stack Developer
+<h2 align="center">💻 Aspiring React & Full Stack Developer</h2><p align="center">
+  I'm a computer science student passionate about Web Development, Programming and Artificial Intelligence.
+</p><p align="center">
+  <a href="https://github.com/TheARVEX">
+    <img src="https://img.shields.io/badge/GitHub-TheARVEX-black?logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_INSTAGRAM_LINK">
+    <img src="https://img.shields.io/badge/Instagram-My%20Profile-E4405F?logo=instagram&logoColor=white" />
+  </a>
+</p>
+<br>
 
-I'm a computer science student passionate about web development, programming, and building modern web applications.
+🌱 Currently Learning
 
-- 🌱 Currently learning JavaScript
-- ⚛️ Planning to learn React
-- 🚀 Interested in Frontend & Backend Development
-- 🤖 Passionate about Artificial Intelligence
-- 🎯 Working towards becoming a Full Stack Developer
+- JavaScript
+- Improving my Frontend skills
+- Preparing to learn React
 
 ---
-
-🛠️ Currently Working With
-
-HTML5 | CSS3 | JavaScript (Beginner)
 
 🎯 My Future Goals
 
@@ -24,7 +28,15 @@ HTML5 | CSS3 | JavaScript (Beginner)
 - Become a Full Stack Developer
 - Explore Artificial Intelligence
 
+---
+
 🚀 My Projects
 
-- "Padidar" (https://thearvex.github.io/Padidar/) – My first frontend web project
-- Analog & Digital Clock – Built with HTML, CSS and JavaScript
+- 🌐 "Padidar" (https://thearvex.github.io/Padidar/) – My first frontend web project
+- ⏰ Analog & Digital Clock – Built with HTML, CSS and JavaScript
+
+🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,webstorm" />
+</p>---
