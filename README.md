@@ -6,7 +6,7 @@
   <a href="https://github.com/TheARVEX">
     <img src="https://img.shields.io/badge/GitHub-TheARVEX-black?logo=github&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/armin-sarafrazy">
+  <a href="https://www.instagram.com/armin_sarafrazy">
     <img src="https://img.shields.io/badge/Instagram-My%20Profile-E4405F?logo=instagram&logoColor=white" />
   </a>
 </p>
