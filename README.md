@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi 👋, I'm Armin Sarafrazi 'TheARVEX'
 
-<!--
-**TheARVEX/TheARVEX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring React & Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a computer science student passionate about web development, programming, and building modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning JavaScript
+- ⚛️ Planning to learn React
+- 🚀 Interested in Frontend & Backend Development
+- 🤖 Passionate about Artificial Intelligence
+- 🎯 Working towards becoming a Full Stack Developer
+
+---
+
+🛠️ Currently Working With
+
+HTML5 | CSS3 | JavaScript (Beginner)
+
+🎯 My Future Goals
+
+- Master JavaScript
+- Learn React
+- Learn Backend Development
+- Become a Full Stack Developer
+- Explore Artificial Intelligence
+
+🚀 My Projects
+
+- "Padidar" (https://thearvex.github.io/Padidar/) – My first frontend web project
+- Analog & Digital Clock – Built with HTML, CSS and JavaScript
