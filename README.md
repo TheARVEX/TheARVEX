@@ -6,7 +6,7 @@
   <a href="https://github.com/TheARVEX">
     <img src="https://img.shields.io/badge/GitHub-TheARVEX-black?logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_INSTAGRAM_LINK">
+  <a href="https://www.instagram.com/armin-sarafrazy">
     <img src="https://img.shields.io/badge/Instagram-My%20Profile-E4405F?logo=instagram&logoColor=white" />
   </a>
 </p>
@@ -37,6 +37,6 @@
 
 🛠️ Languages and Tools
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,webstorm" />
-</p>---
+</p>
