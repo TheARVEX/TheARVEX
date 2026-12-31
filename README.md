@@ -32,11 +32,11 @@
 
 🚀 My Projects
 
-- 🌐 "Padidar" (https://thearvex.github.io/Padidar/) – My first frontend web project
+- 🌐 "Padidar" – My first frontend web project
 - ⏰ Analog & Digital Clock – Built with HTML, CSS and JavaScript
 
 🛠️ Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,webstorm,linux"/>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,webstorm,linux,npm"/>
 </p>
